@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>Embossed Character Hover</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <h1>Embossed Character Hover</h1>
+      <p>Move your cursor over each letter</p>
+    </header>
+
+    <section class="demo-frame" aria-label="Embossed text hover demonstration">
+      <div class="emboss-stage">
+        <h2 class="emboss-text" aria-label="HOVER">
+          <span tabindex="0" aria-label="H">H</span><span tabindex="0" aria-label="O">O</span><span tabindex="0" aria-label="V">V</span><span tabindex="0" aria-label="E">E</span><span tabindex="0" aria-label="R">R</span>
+        </h2>
+      </div>
+      <p class="hint">HOVER EACH CHARACTER TO SEE THE 3D EFFECT</p>
+    </section>
+
+    <section class="code-panel">
+      <div class="code-header"><span class="dots"><i></i><i></i><i></i></span><span>style.css</span><span class="language">CSS</span></div>
+      <pre><code>.char {
+  display: inline-block;
+  transition: transform .3s cubic-bezier(.175, .885, .32, 1.275),
+              text-shadow .3s ease;
+}
+.char:hover {
+  transform: scale(1.5) translateY(-5px);
+  z-index: 10;
+  position: relative;
+  color: #333;
+  text-shadow:
+    -2px -2px 4px rgba(255,255,255,.2),
+     3px  3px 6px rgba(0,0,0,.9),
+     8px  8px 15px rgba(0,0,0,.6);
+}</code></pre>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
